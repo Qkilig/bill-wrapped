@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Generated reports & private bill data (never commit your bills!)
+*.wrapped.html
+*.csv
+demo-bills/

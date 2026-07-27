@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bill-wrapped"
+version = "0.1.0"
+description = "Turn your Alipay / WeChat Pay bill exports into a beautiful 'Year in Spending' report. Zero dependencies, 100% offline. 一条命令生成你的年度消费报告"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Qkilig" }]
+keywords = ["alipay", "wechat", "bill", "statistics", "report", "wrapped", "visualization", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Natural Language :: Chinese (Simplified)",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Qkilig/bill-wrapped"
+Issues = "https://github.com/Qkilig/bill-wrapped/issues"
+
+[project.scripts]
+bill-wrapped = "bill_wrapped.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bill_wrapped*"]
